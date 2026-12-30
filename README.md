@@ -203,10 +203,4 @@ More detail: [architecture](docs/ARCHITECTURE.md) · [frontend](docs/FRONTEND.md
 - Agent installers are downloaded from their official sources and run only when you ask; none is bundled.
 - Perch has no account system and sends no telemetry of its own. Model requests go from each agent straight to the provider you configured. Agent CLIs and providers may have their own policies.
 
-## Acknowledgements
-
-[Orca](https://github.com/stablyai/orca) (MIT) was the reference for terminal handling and a number of concrete interaction details. Perch also uses [xterm.js](https://github.com/xtermjs/xterm.js), [Wails](https://github.com/wailsapp/wails), [Lucide](https://github.com/lucide-icons/lucide), [Cascadia Code](https://github.com/microsoft/cascadia-code), [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), and [Geist](https://github.com/vercel/geist-font). See [THIRD-PARTY.md](THIRD-PARTY.md) for licenses.
-
-## License
-
 MIT © 2026 yu7dan. Third-party components and reference implementations are covered in [THIRD-PARTY.md](THIRD-PARTY.md).
